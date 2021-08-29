@@ -7,14 +7,15 @@
 
 ## Commands:
 
-Player:
-/pvp on
-/pvp off
+### Player:
+* /pvp on
+* /pvp off
 
-Staff:
-/pvpmanage
-/createnonpvparea
-/createpvparea
-/removepvparea
+
+### Staff:
+* /pvpmanage
+* /createnonpvparea
+* /createpvparea
+* /removepvparea
 
 For selecting the area to create you must use the item: `Khanx.PvPTool`
