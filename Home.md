@@ -14,8 +14,6 @@
 
 ### Staff:
 * /pvpmanage
-* /createnonpvparea
-* /createpvparea
-* /removepvparea
+* /pvparea pvp/nonpvp/remove
 
 For selecting the area to create you must use the item: `Khanx.PvPTool`
